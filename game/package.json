@@ -1,0 +1,6 @@
+{
+  "name": "botarena-game",
+  "private": true,
+  "type": "module",
+  "description": "Static offline module marker for Botarena's browser ES modules; no dependencies or build step."
+}

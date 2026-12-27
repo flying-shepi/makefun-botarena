@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Botarena — Midnight Freight Dispatch</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230b1322'/%3E%3Cpath d='M24 5 41 15v18L24 43 7 33V15Z' fill='none' stroke='%23ffb454' stroke-width='3'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%234fd1c5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#screen">Skip to main content</a>
+  <div class="app">
+    <header class="masthead">
+      <a class="brand" href="#arena" aria-label="Botarena home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3 42 13.5v21L24 45 6 34.5v-21Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M24 11 35 17.5v13L24 37 13 30.5v-13Z" fill="rgba(255,180,84,.13)" stroke="#ffb454" stroke-width="1.6"/>
+          <circle cx="24" cy="24" r="4.2" fill="#ffb454"/>
+          <path d="M4 19h7M37 19h7M4 29h7M37 29h7" stroke="#4fd1c5" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-copy">
+          <span class="brand-kicker">MAKE.FUN / NIGHT DISPATCH</span>
+          <span class="brand-name">BOTARENA</span>
+        </span>
+      </a>
+      <div class="masthead-right" aria-hidden="true">
+        <span class="signal-pill"><i></i> LOCAL ENGINE</span>
+        <span class="masthead-rule">LOWEST VALID BID WINS</span>
+        <span class="masthead-rule muted">TIE → SEAT 1</span>
+      </div>
+    </header>
+
+    <nav class="tabs" id="tabs" aria-label="Primary screens">
+      <a class="tab" data-route="arena" href="#arena"><span class="tab-num">01</span><span>Arena</span></a>
+      <a class="tab" data-route="replay" href="#replay"><span class="tab-num">02</span><span>Replay</span></a>
+      <a class="tab" data-route="leaderboard" href="#leaderboard"><span class="tab-num">03</span><span>Leaderboard</span></a>
+      <a class="tab" data-route="versions" href="#versions"><span class="tab-num">04</span><span>Versions</span></a>
+      <a class="tab" data-route="developer" href="#developer"><span class="tab-num">05</span><span>Developer</span></a>
+      <span class="tabs-status" id="global-status">READY</span>
+    </nav>
+
+    <main class="screen" id="screen" tabindex="-1" aria-live="polite"></main>
+
+    <footer class="footer">
+      <span>BOTARENA <b>//</b> DETERMINISTIC AUCTION ARENA</span>
+      <span class="footer-dot">●</span>
+      <span>30 ORDERS × 2 LEGS × 2 SEATS</span>
+      <span class="footer-spacer"></span>
+      <span id="footer-meta">OFFLINE · NO WALLET · NO NETWORK</span>
+    </footer>
+  </div>
+  <noscript>Botarena needs JavaScript to run its local duel engine. No network access is required.</noscript>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
